@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gruppen-Einteiler</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="claude:search" content="Ein Werkzeug zum zufälligen Einteilen von Gruppen, etwa für eine Schulklasse. Man trägt Namen mit Geschlecht ein, wählt Gruppenanzahl oder Gruppengröße und eine Mischart, legt fest, wer nicht oder immer zusammen sein soll, und würfelt die Gruppen aus. Das Ergebnis erscheint als farbige Karten mit Drag and Drop, zum Kopieren und Drucken. Auch bekannt als Gruppengenerator, Team-Zufallsgenerator oder Klassen-Einteiler.">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f6f2,#16151b);--card:light-dark(#ffffff,#211f29);--ink:light-dark(#1d1b24,#f1eff6);--muted:light-dark(#686474,#a9a5b6);
+--line:light-dark(#e6e3ec,#34313f);--soft:light-dark(#f2f0f7,#2a2734);
+--sun:light-dark(#ffd23f,#ffd23f);--sunInk:#1d1b24;
+--pri:light-dark(#5b3fd1,#9d8bff);--priInk:light-dark(#fff,#16151b);--priSoft:light-dark(#ece8ff,#2f2a4d);
+--f:light-dark(#d43b66,#ff7ca0);--fbg:light-dark(#fde9ef,#3c2230);
+--m:light-dark(#1f6fd1,#6fb0ff);--mbg:light-dark(#e3effd,#1d2c42);
+--warn:light-dark(#8a4b00,#ffc46b);--warnbg:light-dark(#fff3dc,#3a2b14);
+--bad:light-dark(#c62828,#ff8a80);--ok:light-dark(#1b7f4b,#7be0a6);
+--r:18px;--sh:0 1px 2px rgb(0 0 0/.05),0 6px 24px rgb(40 30 90/.07)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{line-height:1.1;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sun);color:var(--sunInk);padding:22px 0 64px}
+.hero .wrap{display:flex;align-items:center;gap:16px}
+.hero h1{font-size:clamp(30px,6vw,48px);letter-spacing:-.02em;font-weight:800}
+.hero p{margin:6px 0 0;font-size:17px;opacity:.85}
+.logo{width:clamp(64px,14vw,96px);height:clamp(64px,14vw,96px);flex:none;border-radius:22px;background:#fff;padding:4px;box-shadow:0 4px 14px rgb(0 0 0/.12);display:block}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" alt="" src="data:image/webp;base64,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">
+    <div>
+      <h1>Gruppen-Einteiler</h1>
+      <p>Zufällig würfeln. Fair in Teams einteilen.</p>
+    </div>
+  </div>
+</header>
+
+<style>
+main{margin-top:-44px;padding-bottom:60px}
+.layout{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);grid-template-areas:"people" "rules" "settings"}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"people settings" "people rules";align-items:start}}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:20px;border:1px solid var(--line)}
+.card>h2{display:flex;align-items:center;gap:10px;font-size:22px;margin-bottom:14px}
+.card>h2 small{font-size:14px;font-weight:500;color:var(--muted)}
+.num{width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--card);display:grid;place-items:center;font-size:16px;flex:none}
+.lbl{display:block;font-weight:700;font-size:15px;margin:18px 0 8px}
+.hint{color:var(--muted);font-size:14px;margin:8px 0 0}
+.btn{min-height:48px;padding:10px 18px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .08s,background .15s,border-color .15s;text-align:center;line-height:1.2}
+.btn:hover{border-color:var(--pri)}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--pri);border-color:var(--pri);color:var(--priInk)}
+.btn.small{min-height:40px;padding:6px 12px;font-size:14px;border-radius:12px}
+.btn.ghost{border-color:transparent;background:var(--soft)}
+.btn.danger{color:var(--bad)}
+.btn small{display:block;font-weight:500;font-size:13px;opacity:.75}
+.btn svg{width:20px;height:20px;flex:none}
+.seg{display:flex;flex-wrap:wrap;background:var(--soft);border-radius:14px;padding:4px;gap:4px}
+.seg button{flex:1 1 140px;min-height:44px;border:0;border-radius:11px;background:transparent;font-weight:700;cursor:pointer;padding:8px 10px;color:var(--muted)}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.12)}
+input[type=text],input[type=number],select,textarea{width:100%;min-height:48px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;background:var(--card);font-size:16px}
+input:focus,select:focus,textarea:focus{border-color:var(--pri);outline:none}
+textarea{resize:vertical;min-height:140px;line-height:1.5}
+</style>
+
+<main class="wrap">
+<div class="layout">
+
+<style>
+.area-people{grid-area:people}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.stat{padding:6px 12px;border-radius:999px;background:var(--soft);font-weight:700;font-size:14px}
+.stat.f{background:var(--fbg);color:var(--f)}.stat.m{background:var(--mbg);color:var(--m)}
+.addrow{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:560px){.addrow{grid-template-columns:minmax(0,1fr) auto}.addrow input{grid-column:1/-1}}
+.gpick{display:flex;gap:6px}
+.gpick button{flex:1;min-height:48px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;padding:6px 14px;white-space:nowrap}
+.gpick button.f.on{background:var(--fbg);border-color:var(--f);color:var(--f)}
+.gpick button.m.on{background:var(--mbg);border-color:var(--m);color:var(--m)}
+.fold{margin-top:12px;border:2px solid var(--line);border-radius:14px;padding:0 14px}
+.fold summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center;gap:8px;list-style:none}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::after{content:"+";margin-left:auto;font-size:22px;color:var(--muted)}
+.fold[open] summary::after{content:"–"}
+.fold[open]{padding-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.row>*{flex:1 1 200px}
+.numfield{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px}
+.numfield.f{color:var(--f)}.numfield.m{color:var(--m)}
+.numfield input{color:var(--ink)}
+.listhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:20px 0 8px;flex-wrap:wrap}
+.listhead b{font-size:17px}
+.listhead div{display:flex;gap:6px}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+@media(min-width:900px){.plist{max-height:560px;overflow:auto;padding-right:4px}}
+.person{display:flex;align-items:center;gap:8px;padding:6px;border-radius:14px;background:var(--soft)}
+.gbadge{width:44px;height:44px;border-radius:12px;border:2px solid transparent;font-size:24px;font-weight:800;cursor:pointer;flex:none;display:grid;place-items:center}
+.gbadge.f{background:var(--fbg);color:var(--f)}.gbadge.m{background:var(--mbg);color:var(--m)}
+.gbadge.guess{border:2px dashed currentColor}
+.pname{flex:1;font-weight:600;overflow-wrap:anywhere}
+.pname small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+.person input{flex:1;min-height:44px}
+.icon{width:44px;height:44px;border-radius:12px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--muted);flex:none}
+.icon:hover{background:var(--card);color:var(--ink)}
+.icon.danger:hover{color:var(--bad)}
+.icon svg{width:20px;height:20px}
+.iobtns{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#impBtn{grid-column:1/-1}
+.area-people.dropping{outline:3px dashed var(--pri);outline-offset:-6px;background:var(--priSoft)}
+.empty{text-align:center;color:var(--muted);padding:22px 10px;border:2px dashed var(--line);border-radius:14px}
+</style>
+<section class="card area-people" id="sec-people">
+  <h2><span class="num">1</span> Personen</h2>
+  <div class="stats" id="stats"></div>
+  <div class="addrow">
+    <input type="text" id="nameInput" placeholder="Vorname eingeben …" autocomplete="off" enterkeyhint="done" aria-label="Name">
+    <div class="gpick" id="gpick" role="group" aria-label="Geschlecht">
+      <button type="button" class="f on" data-g="f">♀ Mädchen</button>
+      <button type="button" class="m" data-g="m">♂ Junge</button>
+    </div>
+    <button type="button" class="btn primary" id="addBtn">Hinzufügen</button>
+  </div>
+
+  <details class="fold">
+    <summary>Liste einfügen (ein Name pro Zeile)</summary>
+    <textarea id="bulkText" placeholder="Anna&#10;Ben&#10;Clara, w&#10;David, m"></textarea>
+    <div class="row">
+      <select id="bulkGender" aria-label="Geschlecht für die Liste">
+        <option value="auto">Geschlecht automatisch erkennen</option>
+        <option value="f">Alle als Mädchen</option>
+        <option value="m">Alle als Jungen</option>
+      </select>
+      <button type="button" class="btn primary" id="bulkAdd">Alle hinzufügen</button>
+    </div>
+    <p class="hint">Tipp: Schreibe „Clara, w“ für Mädchen oder „David, m“ für Jungen – das gilt dann immer, egal was oben ausgewählt ist.</p>
+  </details>
+
+  <details class="fold">
+    <summary>Ohne Namen oder mit Zufallsnamen</summary>
+    <p class="hint">Gib nur an, wie viele Mädchen und Jungen es gibt.</p>
+    <div class="row">
+      <label class="numfield f">♀ Anzahl Mädchen<input type="number" id="qtyF" min="0" max="200" value="12" inputmode="numeric"></label>
+      <label class="numfield m">♂ Anzahl Jungen<input type="number" id="qtyM" min="0" max="200" value="12" inputmode="numeric"></label>
+    </div>
+    <div class="row">
+      <button type="button" class="btn" id="phBtn">Platzhalter erstellen<small>Mädchen 1, Junge 1 …</small></button>
+      <button type="button" class="btn" id="rnBtn">Zufallsnamen erzeugen<small>Emma, Noah …</small></button>
+    </div>
+  </details>
+
+  <details class="fold io">
+    <summary>Liste speichern oder laden (Excel / CSV)</summary>
+    <div class="iobtns">
+      <button type="button" class="btn" id="expXlsx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Excel speichern</button>
+      <button type="button" class="btn" id="expCsv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CSV speichern</button>
+      <button type="button" class="btn primary" id="impBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>Datei importieren</button>
+    </div>
+    <input type="file" id="fileIn" accept=".xlsx,.csv,.txt,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+    <p class="hint">Speichert Namen und Geschlecht als Tabelle mit den Spalten „Name“ und „Geschlecht“ (Mädchen/Junge). Zum Laden die Datei wählen oder einfach hierher ziehen.</p>
+  </details>
+
+  <div class="listhead">
+    <b>Liste</b>
+    <div>
+      <button type="button" class="btn small ghost" id="sortBtn">A–Z sortieren</button>
+      <button type="button" class="btn small ghost danger" id="clearBtn">Alle löschen</button>
+    </div>
+  </div>
+  <ul class="plist" id="peopleList"></ul>
+  <p class="hint">Tippe auf ♀ / ♂, um das Geschlecht zu ändern. Gestrichelt = automatisch geraten, bitte kurz prüfen.</p>
+</section>
+
+<style>
+.area-settings{grid-area:settings}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{width:52px;height:52px;border-radius:14px;border:2px solid var(--line);background:var(--card);font-size:26px;font-weight:700;cursor:pointer;flex:none}
+.stepper button:active{transform:scale(.95)}
+.stepper input{width:90px;text-align:center;font-size:22px;font-weight:800;flex:none}
+.stepper span{font-weight:600;color:var(--muted)}
+.methods{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.method{display:flex;gap:12px;align-items:flex-start;text-align:left;padding:12px;border-radius:14px;border:2px solid var(--line);background:var(--card);cursor:pointer;min-height:64px}
+.method.on{border-color:var(--pri);background:var(--priSoft)}
+.method b{display:block}
+.method small{color:var(--muted);font-size:13px;line-height:1.35;display:block;margin-top:2px}
+.mico{width:36px;height:36px;border-radius:10px;flex:none;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--soft)}
+.mico svg{width:22px;height:22px}
+.preview{margin-top:18px;padding:12px 14px;border-radius:14px;background:var(--soft);font-size:15px}
+.cta{width:100%;margin-top:14px;min-height:64px;font-size:20px;border-radius:18px;background:var(--pri);border-color:var(--pri);color:var(--priInk);box-shadow:0 6px 18px rgb(91 63 209/.3)}
+.cta svg{width:28px;height:28px}
+</style>
+<section class="card area-settings" id="sec-settings">
+  <h2><span class="num">3</span> Gruppen einstellen</h2>
+  <span class="lbl" style="margin-top:0">Aufteilen nach</span>
+  <div class="seg" id="modeSeg">
+    <button type="button" data-v="count">Anzahl Gruppen</button>
+    <button type="button" data-v="size">Personen pro Gruppe</button>
+  </div>
+  <div class="stepper" style="margin-top:12px">
+    <button type="button" data-step="-1" aria-label="weniger">−</button>
+    <input type="number" id="numInput" min="1" max="99" inputmode="numeric" aria-label="Zahl">
+    <button type="button" data-step="1" aria-label="mehr">+</button>
+    <span id="numUnit">Gruppen</span>
+  </div>
+  <div id="restRow">
+    <span class="lbl">Wenn es nicht genau aufgeht</span>
+    <div class="seg" id="restSeg">
+      <button type="button" data-v="bigger">Einige Gruppen größer</button>
+      <button type="button" data-v="smaller">Einige Gruppen kleiner</button>
+    </div>
+  </div>
+  <span class="lbl">Wie soll gemischt werden?</span>
+  <div class="methods" id="methods"></div>
+  <span class="lbl">Gruppennamen</span>
+  <div class="seg" id="namingSeg">
+    <button type="button" data-v="numbered">Gruppe 1, 2, 3 …</button>
+    <button type="button" data-v="animals">Team Löwe, Team Adler …</button>
+  </div>
+  <div class="preview" id="preview"></div>
+  <button type="button" class="btn cta" id="goBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/><circle cx="16" cy="16" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="16" cy="8" r="1.4" fill="currentColor"/><circle cx="8" cy="16" r="1.4" fill="currentColor"/></svg>Zufällig einteilen</button>
+</section>
+
+<style>
+.area-rules{grid-area:rules}
+.pairform{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;margin-top:12px}
+.pairform .and{font-weight:800;color:var(--muted)}
+.pairform .btn{grid-column:1/-1}
+.pairs{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:6px}
+.pairs li{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 10px;background:var(--soft);border-radius:14px;flex-wrap:wrap}
+.pchip{padding:6px 10px;border-radius:10px;font-weight:700;font-size:15px}
+.pchip.f{background:var(--fbg);color:var(--f)}.pchip.m{background:var(--mbg);color:var(--m)}
+.pairs .sym{font-weight:800;color:var(--muted);font-size:14px}
+.pairs .icon{margin-left:auto}
+</style>
+<section class="card area-rules" id="sec-rules">
+  <h2><span class="num">2</span> Regeln <small>optional</small></h2>
+  <div class="seg" id="ruleTabs">
+    <button type="button" data-v="never">Nicht zusammen</button>
+    <button type="button" data-v="always">Immer zusammen</button>
+  </div>
+  <p class="hint" id="ruleHint"></p>
+  <div class="pairform">
+    <select id="ruleA" aria-label="Erste Person"></select>
+    <span class="and" id="ruleSym">≠</span>
+    <select id="ruleB" aria-label="Zweite Person"></select>
+    <button type="button" class="btn primary" id="addRule">Paar hinzufügen</button>
+  </div>
+  <ul class="pairs" id="ruleList"></ul>
+</section>
+
+</div>
+
+<style>
+.result{margin-top:28px;scroll-margin-top:12px}
+.rhead{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:14px}
+.rhead h2{font-size:clamp(28px,5vw,40px);letter-spacing:-.02em}
+.rhead p{margin:4px 0 0;color:var(--muted)}
+.ractions{display:flex;flex-wrap:wrap;gap:8px}
+.ractions .btn{flex:1 1 auto}
+.notes{display:grid;gap:8px;margin-bottom:14px}
+.note{padding:12px 14px;border-radius:14px;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.note.warn{background:var(--warnbg);color:var(--warn)}
+.note.info{background:var(--soft);color:var(--ink)}
+.note.good{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+.note i{font-style:normal;font-weight:800;flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:14px;border:2px solid currentColor}
+.dnd-tip{color:var(--muted);font-size:14px;margin:0 0 12px}
+.groups{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.gcard{background:var(--card);border-radius:var(--r);border:2px solid var(--line);box-shadow:var(--sh);padding:14px;transition:border-color .15s,background .15s,transform .15s;display:flex;flex-direction:column}
+.gcard.kind-f{border-top:6px solid var(--f)}.gcard.kind-m{border-top:6px solid var(--m)}.gcard.kind-mixed{border-top:6px solid var(--sun)}
+.gcard.over{border-color:var(--pri);background:var(--priSoft);transform:scale(1.01)}
+.gcard.target{border-style:dashed;border-color:var(--pri);cursor:pointer}
+.ghead{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.gemo{width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:24px;font-weight:800;flex:none}
+.ghead h3{font-size:19px}
+.gmeta{font-size:13px;color:var(--muted);margin-top:2px}
+.gmeta .f{color:var(--f);font-weight:700}.gmeta .m{color:var(--m);font-weight:700}
+.members{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;min-height:52px;flex:1;align-content:flex-start}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:12px;font-weight:700;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;border:2px solid transparent;min-height:44px;touch-action:manipulation}
+.chip.f{background:var(--fbg);color:var(--f)}.chip.m{background:var(--mbg);color:var(--m)}
+.chip span{color:var(--ink)}
+.chip.sel{border-color:var(--pri);box-shadow:0 0 0 3px var(--priSoft)}
+.chip.bad{border-color:var(--bad);border-style:dashed}
+.chip .wm{background:var(--bad);color:#fff;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.chip.ghosted{opacity:.35}
+.dragghost{position:fixed;z-index:50;pointer-events:none;transform:translate(-50%,-60%) rotate(-3deg) scale(1.08);box-shadow:0 10px 30px rgb(0 0 0/.25)}
+.gempty{color:var(--muted);font-size:14px;padding:10px}
+.printhead{display:none}
+</style>
+<section class="result" id="sec-result" hidden>
+  <div class="printhead" id="printHead"></div>
+  <div class="rhead">
+    <div>
+      <h2>Eure Gruppen</h2>
+      <p id="rsub"></p>
+    </div>
+    <div class="ractions">
+      <button type="button" class="btn primary" id="againBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>Neu mischen</button>
+      <button type="button" class="btn" id="copyBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Ergebnis kopieren</button>
+      <button type="button" class="btn" id="printBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>Drucken</button>
+    </div>
+  </div>
+  <div class="notes" id="notes"></div>
+  <p class="dnd-tip">Verschieben: Namen mit der Maus ziehen, am Handy kurz gedrückt halten und ziehen – oder Namen antippen und dann die Zielgruppe antippen.</p>
+  <div class="groups" id="groups"></div>
+</section>
+
+<p class="hint" style="text-align:center;margin-top:40px">Alle Daten bleiben nur in diesem Browser auf diesem Gerät gespeichert.</p>
+</main>
+
+<style>
+#toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--ink);color:var(--card);padding:12px 18px;border-radius:14px;font-weight:600;z-index:80;transition:transform .25s;max-width:calc(100% - 32px);text-align:center}
+#toast.show{transform:translate(-50%,0)}
+#selbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--pri);color:var(--priInk);padding:8px 8px 8px 16px;border-radius:16px;display:none;align-items:center;gap:10px;z-index:70;box-shadow:0 8px 24px rgb(0 0 0/.25);max-width:calc(100% - 24px)}
+#selbar.show{display:flex}
+#selbar button{min-height:40px;border:0;border-radius:11px;padding:6px 12px;font-weight:700;background:rgb(255 255 255/.2);color:inherit;cursor:pointer}
+.modal{position:fixed;inset:0;background:rgb(10 8 20/.5);display:none;place-items:center;z-index:90;padding:16px}
+.modal.show{display:grid}
+.mbox{background:var(--card);border-radius:20px;padding:22px;max-width:440px;width:100%;box-shadow:0 20px 60px rgb(0 0 0/.3)}
+.mbox h3{font-size:21px;margin-bottom:8px}
+.mbox p{margin:0 0 14px;color:var(--muted)}
+.mbox textarea{min-height:200px;margin-bottom:12px;font-size:14px}
+.mbtns{display:flex;flex-wrap:wrap;gap:8px}
+.mbtns .btn{flex:1 1 120px}
+@media print{
+  body{background:#fff;color:#000}
+  .hero,.layout,.ractions,.dnd-tip,.notes,#toast,#selbar,.modal,main>.hint{display:none!important}
+  main{margin:0;padding:0;max-width:none}
+  .printhead{display:block;font-size:22px;font-weight:800;margin-bottom:12px}
+  .rhead{display:none}
+  .groups{grid-template-columns:repeat(3,1fr);gap:10px}
+  .gcard{box-shadow:none;break-inside:avoid;border:1.5px solid #999}
+  .chip{border:1px solid #bbb;min-height:0;padding:4px 8px;background:#fff!important}
+  .chip.f{color:#b0204d}.chip.m{color:#1557a8}.chip span{color:#000}
+  .gemo{background:#eee}
+}
+</style>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="selbar"><span id="seltext"></span><button type="button" id="selCancel">Abbrechen</button></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mbox" id="mbox"></div></div>
+
+<script>
+{
+const STORE_KEY = 'gruppen-einteiler-v1';
+const GIRLS = ['Anna','Emma','Mia','Hannah','Sophia','Emilia','Lina','Marie','Lea','Lena','Clara','Ella','Leonie','Amelie','Luisa','Johanna','Laura','Lara','Paula','Charlotte','Ida','Frieda','Mathilda','Greta','Nele','Lotta','Maja','Elif','Zoe','Sara','Melina','Jana','Julia','Lisa','Nina','Pia','Romy','Helena','Antonia','Carla','Ronja','Selin','Aylin','Mila','Leni','Fiona','Merle','Tilda','Alina','Elena','Katharina','Jasmin','Amira','Smilla','Theresa','Sofia','Lia','Luna','Marlene','Isabel','Hanna','Maria','Sarah','Lilly','Emily','Lucy','Alma','Juna','Nora','Svenja','Zeynep','Mira','Annika','Sophie','Victoria','Eva','Klara','Anni','Leyla','Ava','Elisa','Malia','Valentina','Esra','Line','Ella','Josefine','Magdalena','Celine','Vanessa','Jule','Katja','Franziska','Ronja','Selina','Larissa','Elina'];
+const BOYS = ['Noah','Ben','Paul','Leon','Finn','Elias','Felix','Henry','Luis','Jonas','Emil','Lukas','Max','Theo','Anton','Jakob','Moritz','Oskar','David','Tim','Julian','Niklas','Jan','Tom','Leo','Mats','Matteo','Luca','Liam','Samuel','Simon','Philipp','Erik','Fabian','Jonathan','Karl','Linus','Milan','Nico','Ole','Rafael','Vincent','Mohammed','Yusuf','Emir','Can','Levi','Hannes','Johann','Valentin','Benedikt','Konstantin','Till','Malte','Jannik','Lars','Kilian','Marlon','Adrian','Alexander','Daniel','Florian','Sebastian','Mattis','Jonah','Lennard','Lennart','Jakob','Aaron','Carl','Mika','Ali','Ahmet','Deniz','Arthur','Friedrich','Joshua','Kevin','Tobias','Lorenz','Bastian','Robin','Marc','Ilias','Kai','Piet','Hugo','Lias','Jasper','Michael','Tom','Ole','Benjamin','Dominik','Jannis','Mustafa','Omar'];
+const ANIMALS = [['Löwe','🦁'],['Adler','🦅'],['Tiger','🐯'],['Fuchs','🦊'],['Bär','🐻'],['Wolf','🐺'],['Delfin','🐬'],['Eule','🦉'],['Panda','🐼'],['Pinguin','🐧'],['Koala','🐨'],['Hai','🦈'],['Igel','🦔'],['Biber','🦫'],['Zebra','🦓'],['Giraffe','🦒'],['Elefant','🐘'],['Schildkröte','🐢'],['Krake','🐙'],['Frosch','🐸'],['Biene','🐝'],['Papagei','🦜'],['Faultier','🦥'],['Otter','🦦'],['Hirsch','🦌'],['Einhorn','🦄'],['Drache','🐉'],['Wal','🐳'],['Flamingo','🦩'],['Gepard','🐆'],['Nashorn','🦏'],['Känguru','🦘'],['Lama','🦙'],['Marienkäfer','🐞'],['Schmetterling','🦋'],['Seehund','🦭']];
+const GIRL_SET = new Set(GIRLS.map(n => n.toLowerCase()));
+const BOY_SET = new Set(BOYS.map(n => n.toLowerCase()));
+const SYM = { f: '♀', m: '♂' };
+const ICON = {
+  edit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg>',
+  del: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>',
+  ok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>',
+  x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  mixed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>',
+  balance: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M4 7h16M7 7l-3 7a3 3 0 0 0 6 0L7 7zM17 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></svg>',
+  split: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="7" height="14" rx="2"/><rect x="14" y="5" width="7" height="14" rx="2"/></svg>'
+};
+const METHODS = [
+  { v: 'mixed', t: 'Komplett gemischt', d: 'Alle zufällig, ohne auf das Geschlecht zu achten', i: ICON.mixed, c: '' },
+  { v: 'balanced', t: 'Gemischt & ausgeglichen', d: 'Mädchen und Jungen gleichmäßig auf alle Gruppen verteilt', i: ICON.balance, c: '' },
+  { v: 'separate', t: 'Getrennt', d: 'Reine Mädchen-Gruppen und reine Jungen-Gruppen', i: ICON.split, c: '' },
+  { v: 'onlyF', t: 'Nur Mädchen', d: 'Nur die Mädchen werden eingeteilt', i: '♀', c: 'color:var(--f);background:var(--fbg)' },
+  { v: 'onlyM', t: 'Nur Jungen', d: 'Nur die Jungen werden eingeteilt', i: '♂', c: 'color:var(--m);background:var(--mbg)' }
+];
+
+let state = {
+  people: [], never: [], always: [],
+  settings: { mode: 'count', count: 4, size: 3, rest: 'bigger', method: 'balanced', naming: 'numbered' },
+  result: null
+};
+let newGender = 'f', ruleTab = 'never', editingId = null, selected = null, justDragged = false;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+function rand(n) {
+  if (n <= 1) return 0;
+  try { const a = new Uint32Array(1); crypto.getRandomValues(a); return a[0] % n; } catch (e) { return Math.floor(Math.random() * n); }
+}
+function shuffle(arr) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const person = id => state.people.find(p => p.id === id);
+const pname = id => { const p = person(id); return p ? p.name : '?'; };
+const pg = id => { const p = person(id); return p ? p.g : 'f'; };
+const byName = (a, b) => a.name.localeCompare(b.name, 'de');
+
+function load() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (!raw) return;
+    const d = JSON.parse(raw);
+    if (Array.isArray(d.people)) state.people = d.people.filter(p => p && p.id && p.name).map(p => ({ id: p.id, name: String(p.name), g: p.g === 'm' ? 'm' : 'f', guess: !!p.guess }));
+    if (Array.isArray(d.never)) state.never = d.never;
+    if (Array.isArray(d.always)) state.always = d.always;
+    if (d.settings) Object.assign(state.settings, d.settings);
+    if (d.result && Array.isArray(d.result.groups)) state.result = d.result;
+  } catch (e) {}
+}
+function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
+
+/* ---------- Toast & Dialog ---------- */
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+function ask(title, text, buttons, extra) {
+  return new Promise(res => {
+    const m = $('#modal');
+    $('#mbox').innerHTML = `<h3>${esc(title)}</h3>${text ? `<p>${esc(text)}</p>` : ''}${extra || ''}<div class="mbtns">${buttons.map((b, i) => `<button type="button" class="btn ${b.kind || ''}" data-i="${i}">${esc(b.label)}</button>`).join('')}</div>`;
+    m.classList.add('show');
+    const done = v => { m.classList.remove('show'); m.onclick = null; document.removeEventListener('keydown', key); res(v); };
+    const key = e => { if (e.key === 'Escape') done(null); };
+    document.addEventListener('keydown', key);
+    m.onclick = e => { const b = e.target.closest('button[data-i]'); if (b) done(buttons[+b.dataset.i].value); else if (e.target === m) done(null); };
+    setTimeout(() => { const b = $('#mbox button.primary') || $('#mbox button'); b && b.focus(); }, 30);
+  });
+}
+
+/* ---------- Personen ---------- */
+function guessGender(name) {
+  const first = name.trim().split(/[\s-]+/)[0].toLowerCase();
+  if (GIRL_SET.has(first)) return { g: 'f', guess: false };
+  if (BOY_SET.has(first)) return { g: 'm', guess: false };
+  return { g: /(a|e|ie|y|in|ine|elle)$/.test(first) ? 'f' : 'm', guess: true };
+}
+function parseLine(line, mode) {
+  let s = line.trim();
+  if (!s) return null;
+  let g = null;
+  const m = s.match(/^(.*?)[\s,;:\t(\/]+(w|weiblich|mädchen|maedchen|f|girl|m|männlich|maennlich|junge|j|boy)\)?\.?$/i);
+  if (m && m[1].trim()) {
+    const tag = m[2].toLowerCase();
+    g = /^(w|weiblich|mädchen|maedchen|f|girl)$/.test(tag) ? 'f' : 'm';
+    s = m[1].trim();
+  }
+  s = s.replace(/^[-•*\d.)\s]+/, '').trim();
+  if (!s) return null;
+  if (g) return { name: s, g, guess: false };
+  if (mode === 'auto') { const r = guessGender(s); return { name: s, g: r.g, guess: r.guess }; }
+  return { name: s, g: mode, guess: false };
+}
+function addPerson() {
+  const inp = $('#nameInput');
+  const name = inp.value.trim();
+  if (!name) { inp.focus(); toast('Bitte einen Namen eingeben.'); return; }
+  if (state.people.some(p => p.name.toLowerCase() === name.toLowerCase())) toast(`„${name}“ gibt es schon – trotzdem hinzugefügt.`);
+  state.people.push({ id: uid(), name, g: newGender, guess: false });
+  inp.value = ''; inp.focus();
+  save(); renderAll();
+}
+function addBulk() {
+  const txt = $('#bulkText').value;
+  const mode = $('#bulkGender').value;
+  const rows = txt.split(/\r?\n/).map(l => parseLine(l, mode)).filter(Boolean);
+  if (!rows.length) { toast('Die Liste ist leer.'); return; }
+  rows.forEach(r => state.people.push({ id: uid(), ...r }));
+  $('#bulkText').value = '';
+  const guessed = rows.filter(r => r.guess).length;
+  save(); renderAll();
+  toast(`${rows.length} ${rows.length === 1 ? 'Person' : 'Personen'} hinzugefügt` + (guessed ? ` – bei ${guessed} wurde das Geschlecht geraten, bitte prüfen.` : '.'));
+}
+async function replaceOrAdd() {
+  if (!state.people.length) return 'replace';
+  return ask('Bestehende Liste', `Es sind schon ${state.people.length} Personen eingetragen. Was soll passieren?`, [
+    { label: 'Liste ersetzen', value: 'replace', kind: 'primary' },
+    { label: 'Dazu hinzufügen', value: 'add' },
+    { label: 'Abbrechen', value: null, kind: 'ghost' }
+  ]);
+}
+function readQty() {
+  const f = Math.max(0, Math.min(200, parseInt($('#qtyF').value, 10) || 0));
+  const m = Math.max(0, Math.min(200, parseInt($('#qtyM').value, 10) || 0));
+  return { f, m };
+}
+async function makePeople(kind) {
+  const { f, m } = readQty();
+  if (!f && !m) { toast('Bitte eine Anzahl größer als 0 eingeben.'); return; }
+  const how = await replaceOrAdd();
+  if (!how) return;
+  if (how === 'replace') { state.people = []; state.never = []; state.always = []; state.result = null; }
+  const list = [];
+  if (kind === 'ph') {
+    const startF = state.people.filter(p => /^Mädchen \d+$/.test(p.name)).length;
+    const startM = state.people.filter(p => /^Junge \d+$/.test(p.name)).length;
+    for (let i = 1; i <= f; i++) list.push({ name: 'Mädchen ' + (startF + i), g: 'f' });
+    for (let i = 1; i <= m; i++) list.push({ name: 'Junge ' + (startM + i), g: 'm' });
+  } else {
+    const used = new Set(state.people.map(p => p.name));
+    const pick = (src, n, g) => {
+      const pool = shuffle([...new Set(src)].filter(x => !used.has(x)));
+      const letters = shuffle('ABCDEFGHIKLMNOPRSTVWZ'.split(''));
+      for (let i = 0; i < n; i++) {
+        let nm = pool[i % Math.max(pool.length, 1)] || (g === 'f' ? 'Mädchen' : 'Junge');
+        if (i >= pool.length) nm += ' ' + letters[(i - pool.length) % letters.length] + '.';
+        let k = 2; const base = nm; while (used.has(nm)) nm = base + ' ' + k++;
+        used.add(nm); list.push({ name: nm, g });
+      }
+    };
+    pick(GIRLS, f, 'f'); pick(BOYS, m, 'm');
+  }
+  list.forEach(p => state.people.push({ id: uid(), name: p.name, g: p.g, guess: false }));
+  save(); renderAll();
+  toast(`${list.length} ${kind === 'ph' ? 'Platzhalter' : 'Zufallsnamen'} erstellt.`);
+}
+function deletePerson(id) {
+  state.people = state.people.filter(p => p.id !== id);
+  state.never = state.never.filter(([a, b]) => a !== id && b !== id);
+  state.always = state.always.filter(([a, b]) => a !== id && b !== id);
+  if (state.result) state.result.groups.forEach(g => g.members = g.members.filter(m => m !== id));
+  if (selected === id) setSelected(null);
+  save(); renderAll();
+}
+
+function renderPeople() {
+  const f = state.people.filter(p => p.g === 'f').length, m = state.people.length - f;
+  $('#stats').innerHTML = `<span class="stat f">♀ ${f} Mädchen</span><span class="stat m">♂ ${m} Jungen</span><span class="stat">${state.people.length} gesamt</span>`;
+  const ul = $('#peopleList');
+  if (!state.people.length) { ul.innerHTML = '<li class="empty">Noch niemand eingetragen. Gib oben Namen ein – oder erzeuge Platzhalter bzw. Zufallsnamen.</li>'; return; }
+  ul.innerHTML = state.people.map(p => {
+    const badge = `<button type="button" class="gbadge ${p.g}${p.guess ? ' guess' : ''}" data-act="toggle" title="Geschlecht ändern" aria-label="${p.g === 'f' ? 'Mädchen' : 'Junge'} – zum Ändern tippen">${SYM[p.g]}</button>`;
+    if (p.id === editingId) {
+      return `<li class="person" data-id="${p.id}">${badge}<input type="text" class="editInput" value="${esc(p.name)}" aria-label="Name bearbeiten"><button type="button" class="icon" data-act="save" aria-label="Speichern">${ICON.ok}</button><button type="button" class="icon" data-act="cancel" aria-label="Abbrechen">${ICON.x}</button></li>`;
+    }
+    return `<li class="person" data-id="${p.id}">${badge}<span class="pname">${esc(p.name)}${p.guess ? '<small>Geschlecht geraten</small>' : ''}</span><button type="button" class="icon" data-act="edit" aria-label="Bearbeiten">${ICON.edit}</button><button type="button" class="icon danger" data-act="del" aria-label="Löschen">${ICON.del}</button></li>`;
+  }).join('');
+  if (editingId) { const i = ul.querySelector('.editInput'); if (i) { i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }
+}
+function saveEdit() {
+  const i = $('#peopleList .editInput');
+  const p = person(editingId);
+  if (i && p) { const v = i.value.trim(); if (v) p.name = v; else toast('Der Name darf nicht leer sein.'); }
+  editingId = null; save(); renderAll();
+}
+
+/* ---------- Regeln ---------- */
+function renderRules() {
+  const tabs = $('#ruleTabs').children;
+  tabs[0].textContent = `Nicht zusammen (${state.never.length})`;
+  tabs[1].textContent = `Immer zusammen (${state.always.length})`;
+  [...tabs].forEach(b => b.classList.toggle('on', b.dataset.v === ruleTab));
+  $('#ruleHint').textContent = ruleTab === 'never'
+    ? 'Diese beiden kommen nicht in dieselbe Gruppe (z. B. weil sie sich nicht vertragen).'
+    : 'Diese beiden kommen immer in dieselbe Gruppe.';
+  $('#ruleSym').textContent = ruleTab === 'never' ? '≠' : '+';
+  const opts = state.people.slice().sort(byName).map(p => `<option value="${p.id}">${SYM[p.g]} ${esc(p.name)}</option>`).join('');
+  for (const sel of [$('#ruleA'), $('#ruleB')]) {
+    const v = sel.value;
+    sel.innerHTML = `<option value="">Person wählen …</option>` + opts;
+    if (v && person(v)) sel.value = v;
+  }
+  const list = state[ruleTab];
+  const sym = ruleTab === 'never' ? 'nicht mit' : 'immer mit';
+  $('#ruleList').innerHTML = list.length ? list.map(([a, b], i) =>
+    `<li><span class="pchip ${pg(a)}">${SYM[pg(a)]} ${esc(pname(a))}</span><span class="sym">${sym}</span><span class="pchip ${pg(b)}">${SYM[pg(b)]} ${esc(pname(b))}</span><button type="button" class="icon danger" data-del="${i}" aria-label="Paar löschen">${ICON.del}</button></li>`
+  ).join('') : `<li class="empty" style="display:block">Noch keine Paare festgelegt.</li>`;
+}
+function addRule() {
+  const a = $('#ruleA').value, b = $('#ruleB').value;
+  if (state.people.length < 2) { toast('Dafür braucht es mindestens 2 Personen.'); return; }
+  if (!a || !b) { toast('Bitte zwei Personen auswählen.'); return; }
+  if (a === b) { toast('Bitte zwei verschiedene Personen auswählen.'); return; }
+  const same = ([x, y]) => (x === a && y === b) || (x === b && y === a);
+  if (state[ruleTab].some(same)) { toast('Dieses Paar steht schon in der Liste.'); return; }
+  const other = ruleTab === 'never' ? 'always' : 'never';
+  if (state[other].some(same)) { toast(`Dieses Paar steht schon bei „${other === 'never' ? 'Nicht zusammen' : 'Immer zusammen'}“.`); return; }
+  state[ruleTab].push([a, b]);
+  $('#ruleB').value = '';
+  save(); renderRules(); if (state.result) renderResult();
+  toast('Paar hinzugefügt.');
+}
+
+/* ---------- Einstellungen & Planung ---------- */
+function evenSizes(n, G) { if (G <= 0 || n <= 0) return []; const b = Math.floor(n / G), e = n % G; return Array.from({ length: G }, (_, i) => b + (i < e ? 1 : 0)); }
+function sizesFor(n, s) {
+  if (n <= 0) return [];
+  let G;
+  if (s.mode === 'count') G = Math.max(1, Math.min(s.count, n));
+  else {
+    const k = Math.max(1, s.size);
+    if (n <= k) G = 1;
+    else if (n % k === 0) G = n / k;
+    else G = s.rest === 'bigger' ? Math.floor(n / k) : Math.ceil(n / k);
+  }
+  return evenSizes(n, G);
+}
+function plan() {
+  const s = state.settings, notes = [];
+  let ppl = state.people;
+  if (s.method === 'onlyF') ppl = ppl.filter(p => p.g === 'f');
+  if (s.method === 'onlyM') ppl = ppl.filter(p => p.g === 'm');
+  if (s.method === 'separate') {
+    const F = ppl.filter(p => p.g === 'f'), M = ppl.filter(p => p.g === 'm');
+    let sf = [], sm = [];
+    if (s.mode === 'count') {
+      let G = s.count;
+      if (F.length && M.length) {
+        if (G < 2) { G = 2; notes.push('Für getrennte Gruppen braucht es mindestens 2 Gruppen – darum werden 2 gebildet.'); }
+        let gf = Math.round(G * F.length / ppl.length); gf = Math.max(1, Math.min(G - 1, gf));
+        let gm = G - gf;
+        gf = Math.min(gf, F.length); gm = Math.min(gm, M.length);
+        sf = evenSizes(F.length, gf); sm = evenSizes(M.length, gm);
+      } else if (F.length) sf = evenSizes(F.length, Math.min(G, F.length));
+      else if (M.length) sm = evenSizes(M.length, Math.min(G, M.length));
+    } else { sf = sizesFor(F.length, s); sm = sizesFor(M.length, s); }
+    return { parts: [{ people: F, sizes: sf, kind: 'f' }, { people: M, sizes: sm, kind: 'm' }].filter(p => p.people.length), notes, total: ppl.length };
+  }
+  if (s.mode === 'count' && ppl.length && s.count > ppl.length) notes.push(`Es gibt nur ${ppl.length} ${ppl.length === 1 ? 'Person' : 'Personen'} – darum werden nur ${ppl.length} Gruppen gebildet.`);
+  const kind = s.method === 'onlyF' ? 'f' : s.method === 'onlyM' ? 'm' : 'mixed';
+  return { parts: [{ people: ppl, sizes: sizesFor(ppl.length, s), kind, balance: s.method === 'balanced' }], notes, total: ppl.length };
+}
+function describeSizes(sizes) {
+  const c = {}; sizes.forEach(x => c[x] = (c[x] || 0) + 1);
+  const keys = Object.keys(c).map(Number).sort((a, b) => b - a);
+  const G = sizes.length;
+  const head = `<b>${G} ${G === 1 ? 'Gruppe' : 'Gruppen'}</b>`;
+  if (keys.length === 1) return `${head} mit je ${keys[0]} ${keys[0] === 1 ? 'Person' : 'Personen'}`;
+  return `${head}: ` + keys.map(k => `${c[k]} × ${k} Personen`).join(', ');
+}
+function renderSettings() {
+  const s = state.settings;
+  [...$('#modeSeg').children].forEach(b => b.classList.toggle('on', b.dataset.v === s.mode));
+  [...$('#restSeg').children].forEach(b => b.classList.toggle('on', b.dataset.v === s.rest));
+  [...$('#namingSeg').children].forEach(b => b.classList.toggle('on', b.dataset.v === s.naming));
+  $('#numInput').value = s.mode === 'count' ? s.count : s.size;
+  $('#numUnit').textContent = s.mode === 'count' ? 'Gruppen' : 'Personen pro Gruppe';
+  $('#restRow').hidden = s.mode !== 'size';
+  $('#methods').innerHTML = METHODS.map(m => `<button type="button" class="method${m.v === s.method ? ' on' : ''}" data-v="${m.v}" aria-pressed="${m.v === s.method}"><span class="mico" style="${m.c}">${m.i}</span><span><b>${m.t}</b><small>${m.d}</small></span></button>`).join('');
+  renderPreview();
+}
+function renderPreview() {
+  const s = state.settings, el = $('#preview');
+  if (!state.people.length) { el.innerHTML = 'Noch keine Personen eingetragen.'; return; }
+  const p = plan();
+  if (!p.total) { el.innerHTML = s.method === 'onlyF' ? 'In der Liste sind keine Mädchen.' : 'In der Liste sind keine Jungen.'; return; }
+  let html;
+  if (s.method === 'separate') {
+    html = `<b>${p.total} Personen</b> ergeben:<br>` + p.parts.map(pt => `${pt.kind === 'f' ? '♀ Mädchen' : '♂ Jungen'}: ${describeSizes(pt.sizes)}`).join('<br>');
+  } else {
+    html = `<b>${p.total} ${p.total === 1 ? 'Person' : 'Personen'}</b> ergeben ${describeSizes(p.parts[0].sizes)}.`;
+  }
+  if (p.notes.length) html += `<br><span style="color:var(--warn)">${p.notes.map(esc).join('<br>')}</span>`;
+  el.innerHTML = html;
+}
+function setNum(v) {
+  const s = state.settings;
+  v = Math.max(1, Math.min(99, parseInt(v, 10) || 1));
+  if (s.mode === 'count') s.count = v; else s.size = v;
+  save(); renderSettings();
+}
+
+/* ---------- Einteilen ---------- */
+function girlTargets(sizes, F, N) {
+  const ideal = sizes.map(x => N ? x * F / N : 0);
+  const t = ideal.map(Math.floor);
+  let rest = F - t.reduce((a, b) => a + b, 0);
+  const order = shuffle(sizes.map((_, i) => i)).sort((a, b) => (ideal[b] - t[b]) - (ideal[a] - t[a]));
+  for (const i of order) { if (rest <= 0) break; if (t[i] < sizes[i]) { t[i]++; rest--; } }
+  return t;
+}
+function assign(ids, sizes, balance, notes) {
+  const idset = new Set(ids);
+  const parent = {}; ids.forEach(i => parent[i] = i);
+  const find = x => parent[x] === x ? x : (parent[x] = find(parent[x]));
+  state.always.forEach(([a, b]) => { if (idset.has(a) && idset.has(b)) parent[find(a)] = find(b); });
+  const um = {}; ids.forEach(i => { const r = find(i); (um[r] = um[r] || []).push(i); });
+  const units = Object.values(um).map(m => ({ ids: m, f: m.filter(i => pg(i) === 'f').length, m: m.filter(i => pg(i) === 'm').length }));
+  const conf = new Set();
+  state.never.forEach(([a, b]) => { if (idset.has(a) && idset.has(b)) { conf.add(a + '|' + b); conf.add(b + '|' + a); } });
+  const G = sizes.length, F = units.reduce((s, u) => s + u.f, 0), N = ids.length;
+  let best = null;
+  for (let t = 0; t < 500; t++) {
+    const gT = balance ? girlTargets(sizes, F, N) : null;
+    const order = shuffle(units).sort((a, b) => b.ids.length - a.ids.length);
+    const gs = sizes.map(() => ({ ids: [], f: 0, m: 0 }));
+    let score = 0;
+    for (const u of order) {
+      let bs = Infinity, cands = [];
+      for (let i = 0; i < G; i++) {
+        const g = gs[i], cap = sizes[i] - g.ids.length;
+        let c = 0;
+        for (const x of u.ids) for (const y of g.ids) if (conf.has(x + '|' + y)) c++;
+        let sc = c * 10000 + (cap >= u.ids.length ? 0 : (u.ids.length - cap) * 100);
+        if (balance) sc += (Math.max(0, g.f + u.f - gT[i]) + Math.max(0, g.m + u.m - (sizes[i] - gT[i]))) * 10;
+        if (sc < bs) { bs = sc; cands = [i]; } else if (sc === bs) cands.push(i);
+      }
+      const i = cands[rand(cands.length)];
+      gs[i].ids.push(...u.ids); gs[i].f += u.f; gs[i].m += u.m; score += bs;
+    }
+    if (!best || score < best.score) best = { score, gs };
+    if (score === 0) break;
+  }
+  if (best.gs.some((g, i) => g.ids.length !== sizes[i])) notes.push('Die Gruppen sind nicht ganz gleich groß, weil einige Personen immer zusammen sein sollen.');
+  return best.gs.map(g => shuffle(g.ids));
+}
+function nameGroups(groups, naming) {
+  if (naming === 'animals') {
+    const an = shuffle(ANIMALS);
+    groups.forEach((g, i) => { const a = an[i % an.length]; g.name = 'Team ' + a[0] + (i >= an.length ? ' ' + (Math.floor(i / an.length) + 1) : ''); g.emoji = a[1]; });
+  } else groups.forEach((g, i) => { g.name = 'Gruppe ' + (i + 1); g.emoji = ''; });
+}
+function generate() {
+  const s = state.settings;
+  if (!state.people.length) { toast('Bitte zuerst Personen eintragen.'); $('#sec-people').scrollIntoView({ behavior: 'smooth' }); $('#nameInput').focus({ preventScroll: true }); return; }
+  const p = plan();
+  if (!p.total) { toast(s.method === 'onlyF' ? 'In der Liste sind keine Mädchen.' : 'In der Liste sind keine Jungen.'); return; }
+  const notes = [...p.notes];
+  const groups = [];
+  for (const part of p.parts) {
+    assign(part.people.map(x => x.id), part.sizes, part.balance, notes).forEach(m => groups.push({ id: uid(), kind: part.kind, members: m }));
+  }
+  nameGroups(groups, s.naming);
+  state.result = { groups, method: s.method, notes: [...new Set(notes)], created: Date.now(), manual: false };
+  setSelected(null);
+  save(); renderResult();
+  const sec = $('#sec-result');
+  sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const g = $('#groups'); g.animate && g.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 280, easing: 'ease-out' });
+}
+
+/* ---------- Ergebnis ---------- */
+function bondRoots() {
+  const parent = {};
+  const find = x => (parent[x] ??= x) === x ? x : (parent[x] = find(parent[x]));
+  state.always.forEach(([a, b]) => { parent[find(a)] = find(b); });
+  return find;
+}
+function validate(r) {
+  const where = {};
+  r.groups.forEach((g, gi) => g.members.forEach(id => where[id] = gi));
+  const warns = [], bad = new Set();
+  const root = bondRoots();
+  state.never.forEach(([a, b]) => {
+    if (a in where && b in where && where[a] === where[b]) {
+      let why = '';
+      if (!r.manual) why = root(a) === root(b)
+        ? ' Das ließ sich nicht vermeiden, weil die „Immer zusammen“-Regeln die beiden in dieselbe Gruppe bringen.'
+        : ' Es gab keine Einteilung, die alle Regeln gleichzeitig erfüllt.';
+      warns.push(`<b>${esc(pname(a))}</b> und <b>${esc(pname(b))}</b> sollten nicht zusammen sein, sind aber beide in „${esc(r.groups[where[a]].name)}“.${why}`);
+      bad.add(a); bad.add(b);
+    }
+  });
+  state.always.forEach(([a, b]) => {
+    if (a in where && b in where && where[a] !== where[b]) {
+      let why = '';
+      if (r.method === 'separate' && pg(a) !== pg(b)) why = ' Das geht nicht, weil Mädchen und Jungen getrennt eingeteilt werden.';
+      else if (!r.manual) why = ' Sonst wäre eine „Nicht zusammen“-Regel verletzt worden.';
+      warns.push(`<b>${esc(pname(a))}</b> und <b>${esc(pname(b))}</b> sollten immer zusammen sein, sind aber in verschiedenen Gruppen.${why}`);
+      bad.add(a); bad.add(b);
+    } else if (r.method !== 'separate' && ((a in where) !== (b in where)) && (r.method === 'onlyF' || r.method === 'onlyM')) {
+      // Partner wurde durch „Nur Mädchen/Jungen“ nicht eingeteilt – kein Hinweis nötig
+    }
+  });
+  return { warns, bad };
+}
+function renderResult() {
+  const sec = $('#sec-result'), r = state.result;
+  if (!r) { sec.hidden = true; return; }
+  r.groups.forEach(g => g.members = g.members.filter(id => person(id)));
+  sec.hidden = false;
+  const total = r.groups.reduce((s, g) => s + g.members.length, 0);
+  const label = METHODS.find(m => m.v === r.method);
+  $('#rsub').textContent = `${total} Personen in ${r.groups.length} Gruppen · ${label ? label.t : ''}${r.manual ? ' · von Hand angepasst' : ''}`;
+  $('#printHead').textContent = `Gruppeneinteilung – ${new Date(r.created).toLocaleDateString('de-DE')}`;
+  const { warns, bad } = validate(r);
+  const inResult = new Set(r.groups.flatMap(g => g.members));
+  const shouldBe = state.people.filter(p => r.method === 'onlyF' ? p.g === 'f' : r.method === 'onlyM' ? p.g === 'm' : true);
+  const missing = shouldBe.filter(p => !inResult.has(p.id));
+  let notes = warns.map(w => `<div class="note warn"><i>!</i><div>${w}</div></div>`);
+  notes = notes.concat((r.notes || []).map(n => `<div class="note info"><i>i</i><div>${esc(n)}</div></div>`));
+  if (missing.length) notes.push(`<div class="note info"><i>i</i><div>${missing.length === 1 ? `<b>${esc(missing[0].name)}</b> ist` : `<b>${missing.length} Personen</b> sind`} neu und noch nicht eingeteilt. Drücke „Neu mischen“, um sie mit einzuteilen.</div></div>`);
+  if (!warns.length && (state.never.length || state.always.length)) notes.unshift(`<div class="note good"><i>✓</i><div>Alle Regeln sind eingehalten.</div></div>`);
+  $('#notes').innerHTML = notes.join('');
+  $('#groups').innerHTML = r.groups.map((g, gi) => {
+    const f = g.members.filter(id => pg(id) === 'f').length, m = g.members.length - f;
+    const tag = g.kind === 'f' ? ' · Mädchen-Gruppe' : g.kind === 'm' ? ' · Jungen-Gruppe' : '';
+    const chips = g.members.map(id => `<li class="chip ${pg(id)}${bad.has(id) ? ' bad' : ''}${selected === id ? ' sel' : ''}" data-id="${id}" tabindex="0">${SYM[pg(id)]}<span>${esc(pname(id))}</span>${bad.has(id) ? '<b class="wm">!</b>' : ''}</li>`).join('');
+    return `<div class="gcard kind-${g.kind}${selected && !g.members.includes(selected) ? ' target' : ''}" data-g="${gi}">
+      <div class="ghead"><span class="gemo">${g.emoji || gi + 1}</span><div><h3>${esc(g.name)}</h3><div class="gmeta">${g.members.length} ${g.members.length === 1 ? 'Person' : 'Personen'} · <span class="f">♀ ${f}</span> · <span class="m">♂ ${m}</span>${tag}</div></div></div>
+      <ul class="members">${chips || '<li class="gempty">Leer – Namen hierher ziehen</li>'}</ul></div>`;
+  }).join('');
+}
+function moveMember(id, toGi) {
+  const r = state.result; if (!r) return;
+  const from = r.groups.findIndex(g => g.members.includes(id));
+  if (from < 0 || from === toGi) return;
+  r.groups[from].members = r.groups[from].members.filter(x => x !== id);
+  r.groups[toGi].members.push(id);
+  r.manual = true;
+  setSelected(null);
+  save(); renderResult();
+  toast(`${pname(id)} → ${r.groups[toGi].name}`);
+}
+function setSelected(id) {
+  selected = id;
+  const bar = $('#selbar');
+  if (id) { $('#seltext').textContent = `${pname(id)} ausgewählt – tippe auf die Zielgruppe`; bar.classList.add('show'); }
+  else bar.classList.remove('show');
+  if (state.result) renderResult();
+}
+function resultText() {
+  const r = state.result;
+  let t = `Gruppeneinteilung (${new Date(r.created).toLocaleDateString('de-DE')})\n`;
+  r.groups.forEach(g => {
+    t += `\n${g.name} (${g.members.length})\n`;
+    g.members.forEach(id => t += `• ${pname(id)} ${SYM[pg(id)]}\n`);
+  });
+  return t.trim();
+}
+async function copyResult() {
+  if (!state.result) return;
+  const txt = resultText();
+  try { await navigator.clipboard.writeText(txt); toast('Ergebnis kopiert ✓'); return; } catch (e) {}
+  try {
+    const ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove();
+    if (ok) { toast('Ergebnis kopiert ✓'); return; }
+  } catch (e) {}
+  ask('Ergebnis kopieren', 'Automatisches Kopieren ist hier gesperrt. Markiere den Text und kopiere ihn selbst.', [{ label: 'Schließen', value: 1, kind: 'primary' }], `<textarea readonly>${esc(txt)}</textarea>`);
+}
+function doPrint() {
+  if (!state.result) return;
+  let inFrame = false; try { inFrame = window.self !== window.top; } catch (e) { inFrame = true; }
+  try { window.print(); } catch (e) {}
+  if (inFrame) setTimeout(() => ask('Drucken', 'Falls sich kein Druckfenster geöffnet hat: In dieser Vorschau ist Drucken gesperrt. Öffne die HTML-Datei direkt im Browser, dann funktioniert es – oder kopiere das Ergebnis und füge es in ein Dokument ein.', [{ label: 'Ergebnis kopieren', value: 'copy', kind: 'primary' }, { label: 'Schließen', value: null }]).then(v => { if (v === 'copy') copyResult(); }), 400);
+}
+
+/* ---------- Drag & Drop (Maus + Touch) ---------- */
+let drag = null;
+function groupAt(x, y) { const el = document.elementFromPoint(x, y); return el ? el.closest('.gcard') : null; }
+function startDrag() {
+  const chip = drag.chip;
+  const r = chip.getBoundingClientRect();
+  const gh = chip.cloneNode(true); gh.classList.add('dragghost'); gh.classList.remove('sel');
+  gh.style.width = r.width + 'px';
+  document.body.appendChild(gh);
+  drag.ghost = gh; drag.active = true;
+  chip.classList.add('ghosted');
+  if (navigator.vibrate) try { navigator.vibrate(15); } catch (e) {}
+  moveDrag(drag.x, drag.y);
+}
+function moveDrag(x, y) {
+  drag.x = x; drag.y = y;
+  if (!drag.active) return;
+  drag.ghost.style.left = x + 'px'; drag.ghost.style.top = y + 'px';
+  const g = groupAt(x, y);
+  document.querySelectorAll('.gcard.over').forEach(c => c !== g && c.classList.remove('over'));
+  if (g) g.classList.add('over');
+  if (y < 70) window.scrollBy(0, -12); else if (y > window.innerHeight - 70) window.scrollBy(0, 12);
+}
+function endDrag() {
+  if (!drag) return;
+  clearTimeout(drag.timer);
+  if (drag.active) {
+    const g = groupAt(drag.x, drag.y);
+    drag.ghost.remove();
+    drag.chip.classList.remove('ghosted');
+    document.querySelectorAll('.gcard.over').forEach(c => c.classList.remove('over'));
+    justDragged = true; setTimeout(() => justDragged = false, 50);
+    const id = drag.id; drag = null;
+    if (g) moveMember(id, +g.dataset.g);
+    return;
+  }
+  drag = null;
+}
+const groupsEl = $('#groups');
+groupsEl.addEventListener('mousedown', e => {
+  const chip = e.target.closest('.chip'); if (!chip || e.button !== 0) return;
+  e.preventDefault();
+  drag = { id: chip.dataset.id, chip, sx: e.clientX, sy: e.clientY, x: e.clientX, y: e.clientY, active: false };
+});
+document.addEventListener('mousemove', e => {
+  if (!drag || drag.touch) return;
+  if (!drag.active && Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) > 5) { drag.x = e.clientX; drag.y = e.clientY; startDrag(); }
+  moveDrag(e.clientX, e.clientY);
+});
+document.addEventListener('mouseup', () => { if (drag && !drag.touch) endDrag(); });
+groupsEl.addEventListener('touchstart', e => {
+  const chip = e.target.closest('.chip'); if (!chip || e.touches.length > 1) return;
+  const t = e.touches[0];
+  drag = { id: chip.dataset.id, chip, sx: t.clientX, sy: t.clientY, x: t.clientX, y: t.clientY, active: false, touch: true };
+  drag.timer = setTimeout(() => { if (drag && !drag.active) startDrag(); }, 260);
+}, { passive: true });
+document.addEventListener('touchmove', e => {
+  if (!drag || !drag.touch) return;
+  const t = e.touches[0];
+  if (!drag.active) { if (Math.hypot(t.clientX - drag.sx, t.clientY - drag.sy) > 10) { clearTimeout(drag.timer); drag = null; } return; }
+  e.preventDefault();
+  moveDrag(t.clientX, t.clientY);
+}, { passive: false });
+document.addEventListener('touchend', () => { if (drag && drag.touch) endDrag(); });
+document.addEventListener('touchcancel', () => { if (drag && drag.touch) { if (drag.active) { drag.ghost.remove(); drag.chip.classList.remove('ghosted'); document.querySelectorAll('.gcard.over').forEach(c => c.classList.remove('over')); } clearTimeout(drag.timer); drag = null; } });
+groupsEl.addEventListener('contextmenu', e => { if (e.target.closest('.chip')) e.preventDefault(); });
+groupsEl.addEventListener('click', e => {
+  if (justDragged) return;
+  const card = e.target.closest('.gcard'); if (!card) return;
+  const chip = e.target.closest('.chip');
+  const gi = +card.dataset.g;
+  if (selected) {
+    const inThis = state.result.groups[gi].members.includes(selected);
+    if (!inThis) { moveMember(selected, gi); return; }
+    if (chip && chip.dataset.id !== selected) { setSelected(chip.dataset.id); return; }
+    setSelected(null); return;
+  }
+  if (chip) setSelected(chip.dataset.id);
+});
+groupsEl.addEventListener('keydown', e => {
+  const chip = e.target.closest('.chip');
+  if (chip && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); chip.click(); }
+});
+
+/* ---------- Export / Import (Excel & CSV) ---------- */
+let dl = null;
+try { window.claude?.use?.('downloads')?.then(d => { dl = d; }).catch(() => {}); } catch (e) {}
+const todayStr = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const GLABEL = { f: 'Mädchen', m: 'Junge' };
+const CRC_T = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(b) { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRC_T[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+function zipStore(files) {
+  const enc = new TextEncoder(), parts = [], central = [];
+  let off = 0;
+  for (const f of files) {
+    const name = enc.encode(f.name), data = enc.encode(f.data), crc = crc32(data);
+    const lh = new DataView(new ArrayBuffer(30));
+    lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true);
+    lh.setUint32(14, crc, true); lh.setUint32(18, data.length, true); lh.setUint32(22, data.length, true); lh.setUint16(26, name.length, true);
+    parts.push(new Uint8Array(lh.buffer), name, data);
+    const ch = new DataView(new ArrayBuffer(46));
+    ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true);
+    ch.setUint32(16, crc, true); ch.setUint32(20, data.length, true); ch.setUint32(24, data.length, true); ch.setUint16(28, name.length, true); ch.setUint32(42, off, true);
+    central.push(new Uint8Array(ch.buffer), name);
+    off += 30 + name.length + data.length;
+  }
+  const cdSize = central.reduce((s, p) => s + p.length, 0);
+  const end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true); end.setUint32(12, cdSize, true); end.setUint32(16, off, true);
+  return new Blob([...parts, ...central, new Uint8Array(end.buffer)]);
+}
+const xesc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '');
+function buildXlsx(rows) {
+  const cell = (ref, v, s) => `<c r="${ref}" t="inlineStr"${s ? ' s="1"' : ''}><is><t xml:space="preserve">${xesc(v)}</t></is></c>`;
+  const sheetRows = rows.map((r, i) => `<row r="${i + 1}">${cell('A' + (i + 1), r[0], i === 0)}${cell('B' + (i + 1), r[1], i === 0)}</row>`).join('');
+  return zipStore([
+    { name: '[Content_Types].xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>' },
+    { name: '_rels/.rels', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
+    { name: 'xl/workbook.xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Klassenliste" sheetId="1" r:id="rId1"/></sheets></workbook>' },
+    { name: 'xl/_rels/workbook.xml.rels', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
+    { name: 'xl/styles.xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Standard" xfId="0" builtinId="0"/></cellStyles></styleSheet>' },
+    { name: 'xl/worksheets/sheet1.xml', data: `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols><col min="1" max="1" width="28" customWidth="1"/><col min="2" max="2" width="14" customWidth="1"/></cols><sheetData>${sheetRows}</sheetData></worksheet>` }
+  ]);
+}
+function exportRows() { return [['Name', 'Geschlecht'], ...state.people.map(p => [p.name, GLABEL[p.g]])]; }
+function buildCsv(rows) {
+  const q = v => /[";\r\n]/.test(v) ? '"' + String(v).replace(/"/g, '""') + '"' : v;
+  return '\uFEFF' + rows.map(r => r.map(q).join(';')).join('\r\n') + '\r\n';
+}
+async function saveFile(filename, blob, fallbackText) {
+  if (dl) {
+    try { await dl.save({ filename, data: blob }); toast('Datei gespeichert ✓'); return; }
+    catch (e) {
+      if (e && e.code === 'declined') { toast('Speichern abgebrochen.'); return; }
+      if (e && e.code === 'rate_limited') { toast('Bitte kurz warten und noch einmal versuchen.'); return; }
+    }
+  }
+  let inFrame = false; try { inFrame = window.self !== window.top; } catch (e) { inFrame = true; }
+  if (!inFrame || !window.claude) {
+    try {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      toast('Datei wird heruntergeladen ✓');
+      if (!inFrame) return;
+    } catch (e) {}
+  }
+  ask('Speichern hier nicht möglich', 'In dieser Ansicht kann keine Datei gespeichert werden. Kopiere den Text unten in eine Textdatei und speichere sie mit der Endung .csv – oder öffne die HTML-Datei direkt im Browser.', [{ label: 'Text kopieren', value: 'copy', kind: 'primary' }, { label: 'Schließen', value: null }], `<textarea readonly id="fbText">${esc(fallbackText)}</textarea>`).then(async v => {
+    if (v !== 'copy') return;
+    try { await navigator.clipboard.writeText(fallbackText); toast('Kopiert ✓'); } catch (e) { toast('Kopieren ging nicht – bitte von Hand markieren.'); }
+  });
+}
+function doExport(kind) {
+  if (!state.people.length) { toast('Die Liste ist noch leer.'); return; }
+  const rows = exportRows(), csv = buildCsv(rows);
+  const base = 'Klassenliste-' + todayStr();
+  if (kind === 'xlsx') saveFile(base + '.xlsx', buildXlsx(rows), csv.slice(1));
+  else saveFile(base + '.csv', new Blob([csv], { type: 'text/csv' }), csv.slice(1));
+}
+
+function parseCsv(text) {
+  text = text.replace(/^\uFEFF/, '');
+  const first = text.split(/\r?\n/).find(l => l.trim()) || '';
+  const cnt = ch => first.split(ch).length - 1;
+  const delim = [';', '\t', ','].sort((a, b) => cnt(b) - cnt(a))[0];
+  const rows = []; let row = [], cur = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; }
+      else cur += c;
+    } else if (c === '"' && cur === '') q = true;
+    else if (c === delim) { row.push(cur); cur = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(cur); rows.push(row); row = []; cur = ''; }
+    else cur += c;
+  }
+  if (cur !== '' || row.length) { row.push(cur); rows.push(row); }
+  return rows;
+}
+async function unzip(buf) {
+  const u8 = new Uint8Array(buf), dv = new DataView(buf);
+  let e = -1;
+  for (let i = u8.length - 22; i >= Math.max(0, u8.length - 70000); i--) if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; }
+  if (e < 0) throw new Error('kein zip');
+  const n = dv.getUint16(e + 10, true); let p = dv.getUint32(e + 16, true);
+  const dec = new TextDecoder(), out = {};
+  for (let k = 0; k < n; k++) {
+    const method = dv.getUint16(p + 10, true), csize = dv.getUint32(p + 20, true);
+    const nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), lo = dv.getUint32(p + 42, true);
+    const name = dec.decode(u8.subarray(p + 46, p + 46 + nl));
+    p += 46 + nl + xl + cl;
+    out[name] = async () => {
+      const start = lo + 30 + dv.getUint16(lo + 26, true) + dv.getUint16(lo + 28, true);
+      const raw = u8.slice(start, start + csize);
+      if (method === 0) return dec.decode(raw);
+      if (method !== 8 || typeof DecompressionStream === 'undefined') throw new Error('entpacken');
+      const s = new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+      return new Response(s).text();
+    };
+  }
+  return out;
+}
+async function parseXlsx(buf) {
+  const z = await unzip(buf);
+  const xml = s => new DOMParser().parseFromString(s, 'application/xml');
+  const kids = (el, tag) => [...el.getElementsByTagName('*')].filter(x => x.localName === tag);
+  let sheetPath = null;
+  try {
+    const wb = xml(await z['xl/workbook.xml']());
+    const rid = kids(wb, 'sheet')[0]?.getAttributeNS('http://schemas.openxmlformats.org/officeDocument/2006/relationships', 'id');
+    const rels = xml(await z['xl/_rels/workbook.xml.rels']());
+    const t = kids(rels, 'Relationship').find(r => r.getAttribute('Id') === rid)?.getAttribute('Target');
+    if (t) sheetPath = t.startsWith('/') ? t.slice(1) : 'xl/' + t.replace(/^\.\//, '');
+  } catch (e) {}
+  if (!sheetPath || !z[sheetPath]) sheetPath = Object.keys(z).filter(k => /^xl\/worksheets\/[^/]+\.xml$/.test(k)).sort()[0];
+  if (!sheetPath) throw new Error('kein Blatt');
+  let shared = [];
+  if (z['xl/sharedStrings.xml']) shared = kids(xml(await z['xl/sharedStrings.xml']()), 'si').map(si => kids(si, 't').map(t => t.textContent).join(''));
+  const sh = xml(await z[sheetPath]());
+  const colIdx = ref => { const m = /^([A-Z]+)/.exec(ref || ''); if (!m) return -1; let n = 0; for (const ch of m[1]) n = n * 26 + ch.charCodeAt(0) - 64; return n - 1; };
+  return kids(sh, 'row').map(r => {
+    const arr = [];
+    kids(r, 'c').forEach((c, i) => {
+      const t = c.getAttribute('t'); let v = '';
+      if (t === 'inlineStr') v = kids(c, 't').map(x => x.textContent).join('');
+      else { const ve = kids(c, 'v')[0]; v = ve ? ve.textContent : ''; if (t === 's') v = shared[+v] ?? ''; }
+      const ci = colIdx(c.getAttribute('r')); arr[ci >= 0 ? ci : i] = v;
+    });
+    return Array.from(arr, x => x ?? '');
+  });
+}
+function genderFrom(v) {
+  const s = String(v || '').trim().toLowerCase();
+  if (!s) return null;
+  if (/^(w|weiblich|mädchen|maedchen|madchen|f|female|girl|frau|♀|schülerin|schuelerin)$/.test(s)) return 'f';
+  if (/^(m|männlich|maennlich|mannlich|junge|j|male|boy|mann|♂|schüler|schueler)$/.test(s)) return 'm';
+  return null;
+}
+function rowsToPeople(rows) {
+  rows = rows.map(r => r.map(c => String(c ?? '').trim())).filter(r => r.some(Boolean));
+  if (!rows.length) return [];
+  const h = rows[0].map(c => c.toLowerCase());
+  const find = re => h.findIndex(c => re.test(c));
+  let iName = find(/^(name|namen|vorname|schüler|schueler|schülerin|kind|person)/), iLast = find(/^(nachname|familienname)/), iG = find(/^(geschlecht|gender|sex|m\/w|w\/m|g)$/);
+  const hasHeader = iName >= 0 || iG >= 0;
+  if (hasHeader) rows = rows.slice(1);
+  if (iName < 0) iName = iG === 0 ? 1 : 0;
+  if (iG < 0) iG = hasHeader ? -1 : 1;
+  const out = [];
+  for (const r of rows) {
+    let name = r[iName] || '';
+    if (iLast >= 0 && r[iLast]) name = (name + ' ' + r[iLast]).trim();
+    if (!name) continue;
+    const g = iG >= 0 ? genderFrom(r[iG]) : null;
+    if (g) out.push({ name, g, guess: false });
+    else { const gg = guessGender(name); out.push({ name, g: gg.g, guess: gg.guess }); }
+  }
+  return out;
+}
+async function importFile(file) {
+  if (!file) return;
+  let list;
+  try {
+    const buf = await file.arrayBuffer();
+    const head = new Uint8Array(buf.slice(0, 4));
+    if (head[0] === 0x50 && head[1] === 0x4B) list = rowsToPeople(await parseXlsx(buf));
+    else if (/\.xls$/i.test(file.name)) { toast('Alte .xls-Dateien gehen nicht – bitte in Excel als .xlsx oder .csv speichern.'); return; }
+    else {
+      let text = new TextDecoder('utf-8').decode(buf);
+      if (text.includes('\uFFFD')) { try { text = new TextDecoder('windows-1252').decode(buf); } catch (e) {} }
+      list = rowsToPeople(parseCsv(text));
+    }
+  } catch (e) {
+    toast('Die Datei konnte nicht gelesen werden. Bitte als .xlsx oder .csv speichern.');
+    return;
+  }
+  if (!list || !list.length) { toast('In der Datei wurden keine Namen gefunden.'); return; }
+  const how = await replaceOrAdd();
+  if (!how) return;
+  let skipped = 0;
+  if (how === 'replace') { state.people = []; state.never = []; state.always = []; state.result = null; setSelected(null); }
+  else {
+    const have = new Set(state.people.map(p => p.name.toLowerCase() + '|' + p.g));
+    list = list.filter(p => { const k = p.name.toLowerCase() + '|' + p.g; if (have.has(k)) { skipped++; return false; } have.add(k); return true; });
+  }
+  list.forEach(p => state.people.push({ id: uid(), ...p }));
+  editingId = null;
+  save(); renderAll();
+  const guessed = list.filter(p => p.guess).length;
+  toast(`${list.length} ${list.length === 1 ? 'Person' : 'Personen'} geladen` + (skipped ? `, ${skipped} doppelte übersprungen` : '') + (guessed ? ` – bei ${guessed} wurde das Geschlecht geraten.` : '.'));
+}
+$('#expXlsx').addEventListener('click', () => doExport('xlsx'));
+$('#expCsv').addEventListener('click', () => doExport('csv'));
+$('#impBtn').addEventListener('click', () => $('#fileIn').click());
+$('#fileIn').addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; importFile(f); });
+const peopleSec = $('#sec-people');
+peopleSec.addEventListener('dragover', e => { if ([...(e.dataTransfer?.types || [])].includes('Files')) { e.preventDefault(); peopleSec.classList.add('dropping'); } });
+peopleSec.addEventListener('dragleave', e => { if (!peopleSec.contains(e.relatedTarget)) peopleSec.classList.remove('dropping'); });
+peopleSec.addEventListener('drop', e => { if (!e.dataTransfer?.files?.length) return; e.preventDefault(); peopleSec.classList.remove('dropping'); importFile(e.dataTransfer.files[0]); });
+
+/* ---------- Ereignisse ---------- */
+$('#gpick').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  newGender = b.dataset.g;
+  [...$('#gpick').children].forEach(x => x.classList.toggle('on', x === b));
+});
+$('#addBtn').addEventListener('click', addPerson);
+$('#nameInput').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); addPerson(); } });
+$('#bulkAdd').addEventListener('click', addBulk);
+$('#phBtn').addEventListener('click', () => makePeople('ph'));
+$('#rnBtn').addEventListener('click', () => makePeople('rn'));
+$('#sortBtn').addEventListener('click', () => { state.people.sort(byName); save(); renderPeople(); toast('Alphabetisch sortiert.'); });
+$('#clearBtn').addEventListener('click', async () => {
+  if (!state.people.length) return;
+  const v = await ask('Alle löschen?', 'Alle Personen, Regeln und das Ergebnis werden entfernt. Das kann nicht rückgängig gemacht werden.', [{ label: 'Ja, alles löschen', value: 1, kind: 'primary' }, { label: 'Abbrechen', value: null }]);
+  if (!v) return;
+  state.people = []; state.never = []; state.always = []; state.result = null; editingId = null; setSelected(null);
+  save(); renderAll();
+});
+$('#peopleList').addEventListener('click', async e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const id = b.closest('.person').dataset.id, p = person(id), act = b.dataset.act;
+  if (act === 'toggle') { p.g = p.g === 'f' ? 'm' : 'f'; p.guess = false; save(); renderAll(); }
+  else if (act === 'edit') { editingId = id; renderPeople(); }
+  else if (act === 'save') saveEdit();
+  else if (act === 'cancel') { editingId = null; renderPeople(); }
+  else if (act === 'del') {
+    const n = state.never.concat(state.always).filter(([a, c]) => a === id || c === id).length;
+    if (n) {
+      const v = await ask(`${p.name} löschen?`, `${p.name} steht in ${n} ${n === 1 ? 'Regel' : 'Regeln'}. ${n === 1 ? 'Sie wird' : 'Diese werden'} mit gelöscht.`, [{ label: 'Löschen', value: 1, kind: 'primary' }, { label: 'Abbrechen', value: null }]);
+      if (!v) return;
+    }
+    deletePerson(id);
+  }
+});
+$('#peopleList').addEventListener('keydown', e => {
+  if (!e.target.classList.contains('editInput')) return;
+  if (e.key === 'Enter') { e.preventDefault(); saveEdit(); }
+  if (e.key === 'Escape') { editingId = null; renderPeople(); }
+});
+$('#ruleTabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ruleTab = b.dataset.v; renderRules(); });
+$('#addRule').addEventListener('click', addRule);
+$('#ruleList').addEventListener('click', e => {
+  const b = e.target.closest('[data-del]'); if (!b) return;
+  state[ruleTab].splice(+b.dataset.del, 1);
+  save(); renderRules(); if (state.result) renderResult();
+});
+$('#modeSeg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.settings.mode = b.dataset.v; save(); renderSettings(); });
+$('#restSeg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.settings.rest = b.dataset.v; save(); renderSettings(); });
+$('#namingSeg').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  state.settings.naming = b.dataset.v; save(); renderSettings();
+  if (state.result) { nameGroups(state.result.groups, b.dataset.v); save(); renderResult(); }
+});
+$('#methods').addEventListener('click', e => { const b = e.target.closest('.method'); if (!b) return; state.settings.method = b.dataset.v; save(); renderSettings(); });
+document.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => {
+  const s = state.settings; setNum((s.mode === 'count' ? s.count : s.size) + +b.dataset.step);
+}));
+$('#numInput').addEventListener('change', e => setNum(e.target.value));
+$('#numInput').addEventListener('input', e => {
+  const v = parseInt(e.target.value, 10); if (!v || v < 1) return;
+  const s = state.settings; if (s.mode === 'count') s.count = Math.min(99, v); else s.size = Math.min(99, v);
+  save(); renderPreview();
+});
+$('#goBtn').addEventListener('click', generate);
+$('#againBtn').addEventListener('click', generate);
+$('#copyBtn').addEventListener('click', copyResult);
+$('#printBtn').addEventListener('click', doPrint);
+$('#selCancel').addEventListener('click', () => setSelected(null));
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && selected) setSelected(null); });
+
+function renderAll() { renderPeople(); renderRules(); renderSettings(); renderResult(); }
+load();
+renderAll();
+}
+</script>
+</body>
+</html>
